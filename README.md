@@ -48,6 +48,7 @@ This list is maintained by [Radarward](https://github.com/Radarwardbot/radarward
 - [LibreCrawl](https://github.com/PhialsBasement/LibreCrawl) - Free open-source SEO crawler.
 - [lychee](https://github.com/lycheeverse/lychee) - Fast open-source link checker written in Rust, for sites and files.
 - [LinkChecker](https://github.com/linkchecker/linkchecker) - Open-source command-line tool that finds broken links in websites.
+- [Indexing Quick Check](https://github.com/withgrokbot/indexing-quick-check) - Open-source command-line tool and GitHub Action that checks one public URL for HTTP status and redirects, robots.txt access for Googlebot, noindex directives, canonical tag, XML sitemap, title and meta description.
 
 ## Performance / Core Web Vitals
 
